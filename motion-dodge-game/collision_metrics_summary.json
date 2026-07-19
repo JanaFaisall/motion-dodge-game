@@ -1,0 +1,23 @@
+{
+  "samples": 311,
+  "TP": 3,
+  "TN": 308,
+  "FP": 0,
+  "FN": 0,
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1_score": 1.0,
+  "accuracy_percent": 100.0,
+  "precision_percent": 100.0,
+  "recall_percent": 100.0,
+  "f1_percent": 100.0,
+  "average_iou": 0.0012,
+  "average_iou_percent": 0.12,
+  "average_positive_iou": 0.0516,
+  "average_positive_iou_percent": 5.16,
+  "max_iou": 0.1305,
+  "max_iou_percent": 13.05,
+  "iou_collision_threshold": 0.0447,
+  "learning_steps": 311
+}
