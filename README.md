@@ -6,6 +6,12 @@ The player moves in front of the webcam to control the character and dodge the f
 
 ---
 
+## 🎮 Game Preview
+
+![Color Ball Game Main Menu](README_IMAGES/main-menu.png)
+
+---
+
 ## ✨ Features
 
 - Webcam-based motion control
